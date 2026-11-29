@@ -3,7 +3,7 @@ title: Calendari
 description: Scegli quali calendari importa Mitra, rinominali, ricolorali, riordinali e nascondili, stabilisci dove vanno le nuove voci e sposta le voci tra i calendari.
 ---
 
-Ogni riga della scheda **Calendari** della barra laterale è un calendario. Alcuni sono [salvati in Mitra](integrations/mitra.md), altri provengono da un account che hai collegato. Stanno sotto l'intestazione dell'integrazione a cui appartengono, e tutto ciò che c'è in questa pagina funziona allo stesso modo per tutti, salvo diversa indicazione.
+Ogni riga della scheda **Calendari** della barra laterale è un calendario. Alcuni sono [salvati in Mitra](integrations/mitra.md), altri provengono da un account che hai collegato. Stanno sotto l'intestazione dell'integrazione a cui appartengono, e tutto ciò che c'è in questa pagina funziona allo stesso modo per tutti, salvo diversa indicazione. Puoi anche [raggrupparli a modo tuo](#group-your-calendars), al di là degli account.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/screenshots/calendars-detail-dark.webp">
@@ -22,7 +22,7 @@ Un calendario di un account collegato si crea e si elimina presso il provider, e
 
 ## Nascondere un calendario
 
-L'occhio alla fine di una riga nasconde le voci di quel calendario. Nascondere riguarda solo ciò che vedi: il calendario continua a sincronizzarsi, e le sue voci tornano subito quando lo mostri di nuovo. La ricerca le trova comunque, attenuate.
+L'occhio alla fine di una riga nasconde le voci di quel calendario. Nascondere riguarda solo ciò che vedi: il calendario continua a sincronizzarsi, e le sue voci tornano subito quando lo mostri di nuovo. La ricerca le trova comunque, attenuate. L'occhio su un'intestazione nasconde o mostra in un colpo tutti i calendari sotto di essa.
 
 Nascondere non silenzia un calendario, quindi i suoi [promemoria](reminders.md) suonano ancora. Per fermare del tutto un calendario, disattivalo in **⋯ → Modifica** del suo account.
 
@@ -42,13 +42,24 @@ Scegli un colore nel menu **⋯** del calendario. Finché non lo fai, un calenda
 
 ## Riordinare
 
-I calendari partono nell'ordine in cui Mitra li ha trovati, e gli account nell'ordine in cui li hai collegati. Per disporli a modo tuo, trascina un calendario su o giù all'interno del suo account, oppure trascina un account dalla sua intestazione per spostarlo con tutti i suoi calendari. Su uno schermo touch, tieni premuto per un attimo prima di trascinare, dato che un semplice scorrimento fa scorrere l'elenco. **Sposta su** e **Sposta giù** nel menu **⋯** fanno lo stesso senza trascinare.
+I calendari partono nell'ordine in cui Mitra li ha trovati, e gli account nell'ordine in cui li hai collegati. Per disporli a modo tuo, trascina un calendario su o giù, oppure trascina un gruppo dalla sua intestazione per spostarlo con tutti i suoi calendari. Su uno schermo touch, tieni premuto per un attimo prima di trascinare, dato che un semplice scorrimento fa scorrere l'elenco. **Sposta su** e **Sposta giù** nel menu **⋯** fanno lo stesso senza trascinare.
 
-Un calendario si sposta solo all'interno del proprio account. Un calendario che attivi in seguito si unisce alla fine del suo account, così non disturba l'ordine che hai stabilito.
+Tutti i tuoi calendari condividono un solo ordine, quindi mantengono la loro posizione reciproca comunque li raggruppi. Raggruppato per integrazione, un calendario si sposta solo all'interno del proprio account. Un calendario che attivi in seguito si unisce alla fine, così non disturba l'ordine che hai stabilito.
+
+## Raggruppare i calendari
+
+La barra laterale raggruppa i calendari per l'account da cui provengono, finché non scegli altrimenti. Passa il puntatore sull'elenco dei calendari e premi il pulsante di raggruppamento alla sua fine, allineato con gli occhi, per scegliere:
+
+- **Integrazione**: un'intestazione per account.
+- **Personalizzato**: gruppi che crei tu, ognuno con calendari di qualsiasi account.
+
+In **Personalizzato**, **Nuovo gruppo** alla fine dell'elenco aggiunge un gruppo e ti fa scegliere subito il nome. Trascina un calendario in un gruppo, oppure scegli **Sposta nel gruppo** nel suo menu **⋯**. I calendari senza gruppo stanno in cima all'elenco, senza intestazione: trascinane uno sopra il primo gruppo per toglierlo dal suo gruppo. Rinomina, sposta o elimina un gruppo dal menu **⋯** della sua intestazione. Eliminando un gruppo i suoi calendari restano e tornano in cima. Un calendario sta al massimo in un gruppo.
+
+Su uno schermo touch il pulsante di raggruppamento e **Nuovo gruppo** sono sempre visibili. La stessa scelta si trova in **Impostazioni → Calendario**, e i tuoi gruppi ti seguono su ogni dispositivo.
 
 ## Dove finiscono le nuove voci
 
-Il calendario con l'icona piena è il tuo predefinito: le nuove voci vanno lì a meno che tu non ne scelga un altro. Clicca l'icona di un calendario per renderlo il predefinito, e clicca di nuovo l'icona del predefinito per toglierlo. Senza un predefinito, o finché è nascosto, le nuove voci vanno nel primo calendario visibile, e l'icona piena passa a lui, quindi spostare un calendario in cima lo rende anche il predefinito. La stessa scelta si trova in **Impostazioni → Voci**.
+Il calendario con l'icona piena è il tuo predefinito: le nuove voci vanno lì a meno che tu non ne scelga un altro. Clicca l'icona di un calendario per renderlo il predefinito, e clicca di nuovo l'icona del predefinito per toglierlo. Senza un predefinito, o finché è nascosto, le nuove voci vanno nel primo calendario visibile, e l'icona piena passa a lui, quindi spostare un calendario in cima lo rende anche il predefinito. La stessa scelta si trova in **Impostazioni → Voci**. Un calendario di sola lettura non può essere il predefinito.
 
 Le nuove voci sono eventi, a meno che il calendario non possa contenere solo attività, come una vista Notion. Finché una voce è nuova, il suo editor ha un selettore **Evento** / **Attività**. Una volta salvata, cambiala con **Tipo** nell'editor, purché il suo calendario possa contenere l'altro tipo. Una voce ricorrente mantiene il suo tipo.
 
@@ -83,7 +94,3 @@ Per spostare una voce, aprila e scegli un altro calendario nel suo editor. Per u
 Alcuni calendari non si possono modificare da Mitra: gli [abbonamenti ai calendari](integrations/subscriptions.md) e i calendari che qualcuno ha condiviso con te solo in visualizzazione. Mitra se ne accorge da sola e li contrassegna come di sola lettura.
 
 Puoi aprire le loro voci e leggere, selezionare e copiare tutto ciò che contengono, ma non puoi creare, modificare, spostare o eliminare voci lì, e una voce non può essere spostata in uno di essi. Rinominare, ricolorare, riordinare e nascondere funzionano ancora, dato che sono la tua vista personale del calendario. Se il proprietario in seguito ti permette di apportare modifiche, Mitra se ne accorge alla sincronizzazione successiva.
-
-## Reimportare un calendario
-
-**Reimporta voci**, nel menu **⋯** di un calendario o di un intero account, scarta la copia delle voci di Mitra e le importa di nuovo dal provider. Presso il provider non cambia nulla. Non dovrebbe servirti nell'uso quotidiano, dato che la [sincronizzazione](integrations/README.md#how-syncing-works) si occupa di sé; c'è per quando un calendario appare sbagliato o non aggiornato dopo un aggiornamento. I calendari Mitra non la offrono, dato che non c'è alcun provider da cui importare.

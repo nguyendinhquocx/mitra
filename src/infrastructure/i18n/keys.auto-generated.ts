@@ -162,6 +162,7 @@ declare global {
 		"Calendar options": unknown
 		"Calendar Subscription": unknown
 		"Calendar URL": unknown
+		"CalendarGroupingSetting.Keywords": unknown
 		"Calendars": unknown
 		"Calendars stored in Mitra itself, no account needed": unknown
 		"Cancel or delete?": unknown
@@ -195,9 +196,7 @@ declare global {
 		"Connect": unknown
 		"Connect an account": unknown
 		"Connecting…": unknown
-		"Connector lines in the month view": unknown
-		"Connector lines in the timeline": unknown
-		"Connector lines in the week view": unknown
+		"Connector lines": unknown
 		"ConnectorLines.Keywords": unknown
 		"Continue with Google": unknown
 		"Contributors": unknown
@@ -229,6 +228,7 @@ declare global {
 		"Ctrl": unknown
 		"Current time zone": unknown
 		"Current time zone. Switch to ${city} time to change the zone": unknown
+		"Custom": unknown
 		"Custom color": unknown
 		"Custom CSS": unknown
 		"Custom CSS for everyone": unknown
@@ -238,7 +238,10 @@ declare global {
 		"CustomCssSetting.Keywords": unknown
 		"Dark": unknown
 		"Date": unknown
+		"Day width": unknown
 		"days": unknown
+		"DayWidthSetting.Keywords": unknown
+		"Default": unknown
 		"Default Calendar": unknown
 		"Default Duration": unknown
 		"Default event reminder": unknown
@@ -258,6 +261,7 @@ declare global {
 		"Delete ${count:pluralityNumber} entries?": unknown
 		"Delete calendar": unknown
 		"Delete entry": unknown
+		"Delete group": unknown
 		"Delete just this entry of a series": unknown
 		"Delete repeating entry": unknown
 		"Delete subtasks too?": unknown
@@ -334,6 +338,10 @@ declare global {
 		"Google.SharedCalendarsHint": unknown
 		"GoToDate.Keywords": unknown
 		"GoToToday.Keywords": unknown
+		"Group": unknown
+		"Group by": unknown
+		"Group Calendars By": unknown
+		"Group options": unknown
 		"Guide": unknown
 		"Has attachments": unknown
 		"Hide all calendars": unknown
@@ -360,9 +368,11 @@ declare global {
 		"Install as an App": unknown
 		"Install mitra as an app. It gets its own window, and notifications appear under its own name and icon": unknown
 		"InstanceCssSetting.Keywords": unknown
+		"Integration": unknown
 		"Integration options": unknown
 		"Integration Token": unknown
 		"Interval": unknown
+		"Its calendars stay, in no group": unknown
 		"Its routine counts it as not kept": unknown
 		"Join ${service}": unknown
 		"Keep": unknown
@@ -418,6 +428,7 @@ declare global {
 		"Move subtasks too?": unknown
 		"Move them all by the same amount": unknown
 		"Move to ${name}": unknown
+		"Move to group": unknown
 		"Move to…": unknown
 		"Move up": unknown
 		"Moved to ${name}": unknown
@@ -425,6 +436,7 @@ declare global {
 		"Moving ${count:pluralityNumber} entries…": unknown
 		"Name": unknown
 		"Name after its entries": unknown
+		"Narrower days show more of the week.": unknown
 		"navigate": unknown
 		"Navigation": unknown
 		"never": unknown
@@ -432,6 +444,7 @@ declare global {
 		"never used": unknown
 		"New calendar": unknown
 		"New dev build: ${count:pluralityNumber} commits ahead": unknown
+		"New group": unknown
 		"New routine": unknown
 		"New task": unknown
 		"New token": unknown
@@ -449,6 +462,7 @@ declare global {
 		"No device is registered for reminders yet.": unknown
 		"No entries in this period": unknown
 		"No entries match the filters": unknown
+		"No group": unknown
 		"No matches": unknown
 		"No matching entries": unknown
 		"No release notes available": unknown
@@ -468,6 +482,7 @@ declare global {
 		"NotificationsSetting.Keywords": unknown
 		"Notion": unknown
 		"Notion.TokenHint": unknown
+		"Number of days shown": unknown
 		"Numbers": unknown
 		"Occurrences": unknown
 		"of event at ${time}": unknown
@@ -518,12 +533,9 @@ declare global {
 		"Private": unknown
 		"Progress": unknown
 		"Public": unknown
-		"Re-import entries": unknown
 		"Read and write": unknown
-		"Read every enabled calendar of this account again from the start": unknown
 		"Read on mitracal.com": unknown
 		"Read only": unknown
-		"Read this calendar again from the start": unknown
 		"read-only": unknown
 		"Refactors": unknown
 		"Refresh": unknown
@@ -636,6 +648,7 @@ declare global {
 		"The calendars of your Google account": unknown
 		"The calendars of your iCloud account": unknown
 		"The file stays exactly as it is": unknown
+		"The headings the sidebar lists your calendars under": unknown
 		"The hours you book on Jira issues": unknown
 		"the last ${weekday}": unknown
 		"The originals stay exactly where they are": unknown
@@ -657,6 +670,7 @@ declare global {
 		"This file could not be uploaded": unknown
 		"This relationship could not be saved": unknown
 		"This relationship is not possible": unknown
+		"This window has room for ${days}.": unknown
 		"Time": unknown
 		"Time zone": unknown
 		"Time zone names": unknown

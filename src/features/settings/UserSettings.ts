@@ -12,6 +12,8 @@ export class UserSettings {
 	defaultDurationMinutes?: number
 	/** Grid snap granularity in minutes for time edits and gestures. */
 	snapMinutes?: number
+	/** How wide, in rem, the week view wants a day: each screen shows as many whole days as fit (at least one). */
+	dayWidth?: number
 	/** Lead time in minutes before an event's start for its default reminder (null = none). */
 	defaultReminderMinutes?: number | null
 	/** Lead time in minutes before a task's anchor for its default reminder (0 = at the time, null = none). */
@@ -22,6 +24,8 @@ export class UserSettings {
 	hideCancelled?: boolean
 	/** Whether availability is hidden from the week view. */
 	hideAvailability?: boolean
+	/** The key of the grouping the sidebar lists the calendars by. Which keys there are is the browser's to say: the groupings are registered there (`CalendarGrouping.of`). */
+	calendarGrouping?: string
 	/** The language the app is shown in and the region it is written in (a BCP 47 tag: `fa`, `en-GB`), on every device. */
 	locale?: string
 	/** The account's own stylesheet over Mitra's, without `@import`. */
@@ -48,6 +52,9 @@ export class UserSettings {
 		if (minutes(incoming.snapMinutes, 60)) {
 			settings.snapMinutes = incoming.snapMinutes as number
 		}
+		if (typeof incoming.dayWidth === 'number' && Number.isFinite(incoming.dayWidth) && incoming.dayWidth > 0) {
+			settings.dayWidth = incoming.dayWidth
+		}
 		const reminderMinutes = (value: unknown) =>
 			value === null || (typeof value === 'number' && Number.isInteger(value) && value >= 0 && value <= 28 * 24 * 60)
 		if ('defaultReminderMinutes' in incoming && reminderMinutes(incoming.defaultReminderMinutes)) {
@@ -64,6 +71,9 @@ export class UserSettings {
 		}
 		if (typeof incoming.hideAvailability === 'boolean') {
 			settings.hideAvailability = incoming.hideAvailability
+		}
+		if (typeof incoming.calendarGrouping === 'string' && incoming.calendarGrouping.length <= 64) {
+			settings.calendarGrouping = incoming.calendarGrouping
 		}
 		if (typeof incoming.locale === 'string' && incoming.locale.length <= 64) {
 			try {
