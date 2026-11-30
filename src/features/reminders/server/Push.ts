@@ -5,6 +5,7 @@ import { orm } from '#infrastructure/database/orm.js'
 import { State } from '#infrastructure/database/State.js'
 import { environment, type Environment } from '#infrastructure/server/Environment.js'
 import type { ReminderNotification } from '../ReminderNotification.js'
+import { WebPushSubscription } from '../WebPushSubscription.js'
 
 const logger = createLogger('Push')
 
@@ -41,7 +42,7 @@ export class Push {
 	/** Renders the notification for each device the user registered, in that device's locale and zone; a device gone for good is let go. */
 	async send(user: User, notification: ReminderNotification) {
 		const em = orm.em.fork()
-		const devices = await user.getDevices(em)
+		const devices = (await user.getDevices(em)).filter(device => device instanceof WebPushSubscription)
 		const heading = notification.facts.heading
 		if (!devices.length) {
 			logger.warn(`"${heading}" not delivered: user ${user.id} has no push subscriptions on this instance.`)
@@ -54,12 +55,14 @@ export class Push {
 		await Promise.all(devices.map(async device => {
 			try {
 				await webpush.sendNotification({ endpoint: device.endpoint, keys: device.keys }, JSON.stringify(notification.for(device, now)), options)
+				device.delivered()
 			} catch (error) {
 				const status = (error as { statusCode?: number }).statusCode
 				if (status === 404 || status === 410) {
 					em.remove(device)
 					logger.info(`Pruned a gone push subscription for user ${user.id} (${device.endpoint.slice(0, 48)}…).`)
 				} else {
+					device.delivered(error instanceof Error ? error.message : String(error))
 					logger.warn(`Push to ${device.endpoint.slice(0, 48)}… failed:`, error instanceof Error ? error.message : error)
 				}
 			}
