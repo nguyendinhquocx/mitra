@@ -1,5 +1,5 @@
 ---
-title: 更好的子任务、TickTick、自定义日历分组和高级区域设置构建器
+title: 实时 Markdown 编辑器、更好的子任务、TickTick、通知服务和 Webhook
 ---
 Mitra 0.9 仍在规划中。它把更大的工作汇聚到一起并展示接下来能做什么，让侧边栏顺着你的思路组织，并按你阅读的方式书写日期。
 
@@ -22,8 +22,13 @@ Mitra 0.9 仍在规划中。它把更大的工作汇聚到一起并展示接下�
 	<img src="calendar-groups-light.webp" alt="侧边栏顶部是 Personal 和 Hobbies，下面是 Career 分组，以及把共享账户的 Partner 和 School 与 Upkeep 放在一起的 Family 分组，列表末尾是新建分组和分组按钮，其菜单已打开并选中自定义">
 </picture>
 
-## 高级区域设置构建器
-可以选择的不只是语言和地区，还有书写日期所用的历法、数字、每周的第一天和时钟。第二种历法，例如波斯历，可以显示在你的日期旁边，你也可以手动设置当前时区。
+## 高级区域设置
+Mitra 按你的语言和地区书写日期，现在你可以单独调整每一部分。打开语言下方的**高级**，即可选择地区、历法、12 或 24 小时制、每周从哪天开始以及数字。每个选项都附有示例，选之前就能看到效果。
+
+<picture>
+	<source media="(prefers-color-scheme: dark)" srcset="locale-builder-dark.webp">
+	<img src="locale-builder-light.webp" alt="设置打开在“通用”页：语言的高级视图，地区、历法、时钟、每周的第一天和数字各占一行，再往下是由它们得出的日期、周末、数字和时区名称">
+</picture>
 
 ## 现在就能做的任务
 规划会把没有被其他未完成任务阻塞的未完成任务单独列在一个分区里，让你清楚现在可以着手做什么。
@@ -46,8 +51,15 @@ Mitra 0.9 仍在规划中。它把更大的工作汇聚到一起并展示接下�
 
 文档：[TickTick](../../docs/integrations/ticktick.md)
 
-## 在你所在之处的通知
-提醒会送达你已经在用的工具，例如 ntfy、Apprise 或你自己的 webhook。
+## 通知服务和 Webhook
+提醒可以通过 ntfy，或者 Telegram、Gotify、电子邮件以及 Apprise 支持的众多其他服务送到你的手机，手机上不必安装 Mitra。Webhook 会在提醒到期时，以及你创建、更改或删除条目、完成任务时，通知你自己的自动化，例如 Home Assistant；每个请求都带有签名，可以确认它来自你的 Mitra。
+
+<picture>
+	<source media="(prefers-color-scheme: dark)" srcset="notifications-dark.webp">
+	<img src="notifications-light.webp" alt="已打开“通知”页的设置：默认提醒，然后是“设备和服务”下的一个 ntfy 主题和一个通过 Apprise 的家庭群聊，再往下是两个 Webhook，一个给 Home Assistant，另一个只接收已完成的任务">
+</picture>
+
+文档：[通知服务](../../docs/notifications.md)
 
 ## 更多语言
 Mitra 现已支持日语、韩语和越南语，每种语言都完整翻译，包括文档和网站。日语和韩语使用为它们设计的字体。

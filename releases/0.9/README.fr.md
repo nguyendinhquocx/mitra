@@ -1,5 +1,5 @@
 ---
-title: De meilleures sous-tâches, TickTick, un regroupement personnalisé des calendriers et un configurateur avancé des paramètres régionaux
+title: Un éditeur Markdown en direct, de meilleures sous-tâches, TickTick, des services de notification et les webhooks
 ---
 Mitra 0.9 est encore en préparation. Il rassemble les plus grands travaux et montre ce qui peut être fait ensuite, laisse la barre latérale suivre votre façon de penser et écrit les dates comme vous les lisez.
 
@@ -22,8 +22,13 @@ Regroupez les calendriers de la barre latérale à votre façon, en plus du regr
 	<img src="calendar-groups-light.webp" alt="La barre latérale avec Personal et Hobbies en haut, puis un groupe Career et un groupe Family qui réunit Partner et School, d'un compte partagé, avec Upkeep, et Nouveau groupe et le bouton de regroupement en fin de liste, son menu ouvert sur Personnalisé">
 </picture>
 
-## Configurateur avancé des paramètres régionaux
-Choisissez plus qu'une langue et une région : le calendrier dans lequel vos dates sont écrites, les chiffres, le premier jour de la semaine et l'horloge. Un second calendrier, comme le calendrier persan, peut s'afficher à côté de vos dates, et vous pouvez régler à la main votre fuseau horaire actuel.
+## Paramètres régionaux avancés
+Mitra écrit les dates comme le font votre langue et votre région, et vous pouvez désormais changer chaque élément séparément. Ouvrez **Avancé** sous la langue pour choisir la région, le calendrier, une horloge sur 12 ou 24 heures, le jour où commence votre semaine et les chiffres. Chaque option montre un exemple, pour voir le résultat avant de choisir.
+
+<picture>
+	<source media="(prefers-color-scheme: dark)" srcset="locale-builder-dark.webp">
+	<img src="locale-builder-light.webp" alt="Les réglages ouverts sur Général : la vue avancée de la langue, une ligne pour la région, le calendrier, l’horloge, le premier jour de la semaine et les chiffres, et dessous la date, le week-end, les nombres et les noms de fuseaux horaires qui en découlent">
+</picture>
 
 ## Les tâches réalisables maintenant
 Planification liste dans une section à part les tâches ouvertes qu'aucune autre tâche ouverte ne bloque, pour qu'il soit clair sur quoi vous pouvez travailler tout de suite.
@@ -46,8 +51,15 @@ Connectez votre compte TickTick, et votre Boîte de réception et vos listes pre
 
 Documentation : [TickTick](../../docs/integrations/ticktick.md)
 
-## Des notifications là où vous êtes
-Les rappels atteignent les outils que vous utilisez déjà, comme ntfy, Apprise ou votre propre webhook.
+## Services de notification et webhooks
+Les rappels arrivent sur votre téléphone par ntfy, ou par Telegram, Gotify, l'e-mail et les nombreux autres services avec lesquels Apprise communique, sans que Mitra y soit installé. Un webhook prévient vos propres automatisations, comme Home Assistant, quand un rappel arrive à échéance et quand vous créez, modifiez ou supprimez une entrée ou terminez une tâche. Chaque requête est signée, pour qu'on puisse vérifier qu'elle vient de votre Mitra.
+
+<picture>
+	<source media="(prefers-color-scheme: dark)" srcset="notifications-dark.webp">
+	<img src="notifications-light.webp" alt="Les paramètres ouverts sur Notifications : les rappels par défaut, puis un sujet ntfy et une discussion de famille via Apprise sous Appareils et services, puis deux webhooks, l'un pour Home Assistant et l'autre qui n'apprend que les tâches terminées">
+</picture>
+
+Documentation : [Services de notification](../../docs/notifications.md)
 
 ## Plus de langues
 Mitra parle désormais japonais, coréen et vietnamien, chaque langue entièrement traduite, documentation et site web compris. Le japonais et le coréen s’affichent dans des polices faites pour eux.

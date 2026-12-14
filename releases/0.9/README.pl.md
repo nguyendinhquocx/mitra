@@ -1,5 +1,5 @@
 ---
-title: Lepsze podzadania, TickTick, własne grupowanie kalendarzy i zaawansowany kreator ustawień regionalnych
+title: Edytor Markdown na żywo, lepsze podzadania, TickTick, usługi powiadomień i webhooki
 ---
 Mitra 0.9 jest wciąż planowana. Łączy większe przedsięwzięcia i pokazuje, co można zrobić dalej, pozwala pasku bocznemu podążać za twoim sposobem myślenia i zapisuje daty tak, jak je czytasz.
 
@@ -22,8 +22,13 @@ Grupuj kalendarze na pasku bocznym po swojemu, obok grupowania według integracj
 	<img src="calendar-groups-light.webp" alt="Pasek boczny z kalendarzami Personal i Hobbies na górze, potem grupa Career i grupa Family, która łączy Partner i School ze wspólnego konta z Upkeep, a na końcu listy Nowa grupa i przycisk grupowania, z otwartym menu i wybraną opcją Własne">
 </picture>
 
-## Zaawansowany kreator ustawień regionalnych
-Wybierz więcej niż język i region: kalendarz, w którym zapisywane są twoje daty, cyfry, pierwszy dzień tygodnia i zegar. Obok twoich dat może być widoczny drugi kalendarz, na przykład perski, a swoją bieżącą strefę czasową możesz ustawić ręcznie.
+## Zaawansowane ustawienia regionalne
+Mitra zapisuje daty tak, jak robią to twój język i region, a teraz możesz zmienić każdą część osobno. Otwórz **Zaawansowane** pod językiem, aby wybrać region, kalendarz, zegar 12- lub 24-godzinny, dzień, od którego zaczyna się twój tydzień, i cyfry. Każda opcja pokazuje przykład, więc widzisz efekt, zanim wybierzesz.
+
+<picture>
+	<source media="(prefers-color-scheme: dark)" srcset="locale-builder-dark.webp">
+	<img src="locale-builder-light.webp" alt="Ustawienia otwarte na stronie Ogólne: zaawansowany widok języka z wierszem dla regionu, kalendarza, zegara, pierwszego dnia tygodnia i cyfr, a niżej data, weekend, liczby i nazwy stref czasowych, które z nich wynikają">
+</picture>
 
 ## Zadania, które można zrobić teraz
 Planowanie wymienia w osobnej sekcji otwarte zadania, których nie blokuje żadne inne otwarte zadanie, więc od razu wiadomo, nad czym możesz pracować.
@@ -46,8 +51,15 @@ Połącz swoje konto TickTick, a twoja skrzynka odbiorcza i listy znajdą się n
 
 Dokumentacja: [TickTick](../../docs/integrations/ticktick.md)
 
-## Powiadomienia tam, gdzie jesteś
-Przypomnienia docierają do narzędzi, których już używasz, takich jak ntfy, Apprise czy twój własny webhook.
+## Usługi powiadomień i webhooki
+Przypomnienia docierają na twój telefon przez ntfy albo przez Telegram, Gotify, e-mail i wiele innych usług, z którymi rozmawia Apprise, bez instalowania tam Mitry. Webhook informuje twoje własne automatyzacje, takie jak Home Assistant, gdy nadchodzi przypomnienie oraz gdy tworzysz, zmieniasz lub usuwasz wpis albo oznaczasz zadanie jako gotowe, a każde żądanie jest podpisane, więc można sprawdzić, że pochodzi z twojej Mitry.
+
+<picture>
+	<source media="(prefers-color-scheme: dark)" srcset="notifications-dark.webp">
+	<img src="notifications-light.webp" alt="Ustawienia otwarte na Powiadomieniach: domyślne przypomnienia, potem w sekcji Urządzenia i usługi temat ntfy i czat rodzinny przez Apprise, a dalej dwa webhooki, jeden dla Home Assistant i drugi, który dowiaduje się tylko o gotowych zadaniach">
+</picture>
+
+Dokumentacja: [Usługi powiadomień](../../docs/notifications.md)
 
 ## Więcej języków
 Mitra mówi teraz po japońsku, koreańsku i wietnamsku, a każdy z tych języków jest przetłumaczony w całości, razem z dokumentacją i stroną internetową. Japoński i koreański mają kroje pisma stworzone dla nich.
