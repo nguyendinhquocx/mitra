@@ -414,6 +414,7 @@ declare global {
 		"Leave the originals here and add a copy over there": unknown
 		"Leave them here": unknown
 		"Light": unknown
+		"Loading the routines": unknown
 		"LocaleSetting.Keywords": unknown
 		"Location": unknown
 		"Make attendance optional": unknown
@@ -569,6 +570,7 @@ declare global {
 		"Read on mitracal.com": unknown
 		"Read only": unknown
 		"read-only": unknown
+		"Ready": unknown
 		"Refactors": unknown
 		"Refresh": unknown
 		"Region": unknown
@@ -585,7 +587,7 @@ declare global {
 		"Remove relationship": unknown
 		"Remove reminder": unknown
 		"Remove the date": unknown
-		"Remove the date. The task moves to Unscheduled": unknown
+		"Remove the date. The task goes back to Planning": unknown
 		"Remove the due date": unknown
 		"Remove the end date": unknown
 		"Rename": unknown
@@ -747,7 +749,6 @@ declare global {
 		"Unknown device": unknown
 		"Unknown entry": unknown
 		"Unreleased": unknown
-		"Unscheduled": unknown
 		"Until": unknown
 		"Untitled": unknown
 		"Upcoming": unknown
@@ -760,6 +761,7 @@ declare global {
 		"View on GitHub": unknown
 		"Views": unknown
 		"Visibility": unknown
+		"Waiting": unknown
 		"Webhook": unknown
 		"Webhooks": unknown
 		"WebhooksSetting.Keywords": unknown
